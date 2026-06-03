@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Hiragino Sans', 'Yu Gothic', sans-serif;
+    background: linear-gradient(135deg, #1a5d2e 0%, #0d3818 100%);
+    min-height: 100vh;
+    color: #fff;
+    padding: 30px 0;
+}
+
+.container {
+    width: 95%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.race-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.race-header h1 {
+    font-size: 2rem;
+    color: #ffd700;
+    text-shadow: 2px 2px 0 #8b6914;
+    letter-spacing: 0.1em;
+}
+
+.track {
+    position: relative;
+    background: rgba(0, 0, 0, 0.3);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    padding: 40px 20px;
+    margin-bottom: 30px;
+}
+
+.track-start,
+.track-goal {
+    position: absolute;
+    top: 5px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    color: #ffd700;
+    letter-spacing: 0.1em;
+}
+
+.track-start {
+    left: 25px;
+}
+
+.track-goal {
+    right: 25px;
+}
+
+.lanes {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.lane {
+    position: relative;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.05);
+    border-top: 1px dashed rgba(255, 255, 255, 0.2);
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.2);
+}
+
+.horse {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    font-size: 1rem;
+    font-weight: 900;
+    color: #fff;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    /* JSで left を変えてアニメーションさせる */
+    transition: left 0.1s linear;
+}
+
+.color-1 {
+    background: #ffffff;
+    color: #333 !important;
+    text-shadow: none !important;
+}
+
+.color-2 {
+    background: #1a1a1a;
+}
+
+.color-3 {
+    background: #d32f2f;
+}
+
+.color-4 {
+    background: #1976d2;
+}
+
+.color-5 {
+    background: #fbc02d;
+    color: #333 !important;
+    text-shadow: none !important;
+}
+
+.color-6 {
+    background: #388e3c;
+}
+
+.color-7 {
+    background: #f57c00;
+}
+
+.color-8 {
+    background: #e91e63;
+}
+
+.color-9 {
+    background: #7b1fa2;
+}
+
+.color-10 {
+    background: #00838f;
+}
+
+.race-footer {
+    display: flex;
+    justify-content: center;
+}
+
+.btn {
+    display: inline-block;
+    padding: 16px 50px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(180deg, #ffd700, #d4a017);
+    color: #1a1a1a;
+    box-shadow: 0 4px 0 #8b6914, 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #8b6914, 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+.btn-primary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
